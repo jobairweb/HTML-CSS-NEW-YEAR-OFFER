@@ -1,0 +1,372 @@
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+
+body{
+    
+    margin: 0 auto;
+}
+
+/* hero-section */
+.hero-section {
+    
+    display: flex;           
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: linear-gradient(180deg, rgba(7, 2, 17, 1) 0%, rgba(7, 2, 17, 0) 100%), url('../images/Banner Image.png');
+    height: 500px;
+    margin: 50px 140px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #FFFFFF;
+    border-radius: 16px;
+    
+
+}
+
+
+.hero-title{
+    font-size: 32px;
+}
+.hero-description{
+    font-size: 72px;
+    text-align: center;
+}
+.hero-title, .hero-description {
+    margin: 0;} /* ডিফল্ট সব মার্জিন রিমুভ করবে
+
+
+    /* offer section */
+
+    .offer-section{
+     
+        text-align: center;
+        margin: 120px 258px;
+    }
+
+    .offer-header{
+       font-size: 88px;
+       color: #FF0000;
+    }
+
+    .offer-our{
+
+        font-size: 24px;
+       color: #FF0000;
+    }
+    .offer-categories{
+
+         font-size: 48px;
+       
+    }
+    .offer-img{
+        width: 802px;
+        height: 500px;
+    }
+
+
+    /* midnight party section */
+
+    .midnigt-party-section {
+    background: linear-gradient(90deg, #070211 0%, rgba(7, 2, 17, 0) 100%), 
+                url(../images/Vectorrr.png); /* ফিগমার মতো বাম পাশে অন্ধকার গ্রেডিয়েন্ট */
+    
+    max-width: 1320px; /* ফিগমা অনুযায়ী উইডথ */
+    height: 400px;
+    margin: 120px 140px; /* সেন্টারে আনার জন্য */
+    border-radius: 16px; /* ফিগমাতে রাউন্ড কর্নার আছে */
+    
+    display: flex;
+    align-items: center; /* উপরে-নিচে মাঝখানে রাখবে */
+    justify-content: space-between; /* দুই পাশের কন্টেন্ট আলাদা রাখবে */
+    padding: 0 126px; /* ডানে-বামে সমান প্যাডিং */
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #FFFFFF;
+}
+.item{
+    flex: 1;
+
+}
+
+/* বাম পাশের টেক্সট কন্টেইনার */
+.midnigt-left {
+    max-width: 600px; /* লেখা যেন ছড়িয়ে না যায় */
+    text-align: left; /* লেখা বাম পাশে থাকবে */
+}
+
+.midnight-welcome-tile {
+    font-size: 64px;
+    font-weight: 500px;
+    margin-bottom: 24px;
+}
+
+.midnight-description {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 32px;
+    line-height: 1.6;
+}
+
+.midnight-join {
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* ডান পাশের ইমেজ */
+.midnigt-right img {
+    max-height: 450px; /* ইমেজ সাইজ কন্ট্রোল করা */
+}
+
+.midnight-img{
+    width: 250px;
+    height: 300px;
+}
+
+
+.party-date-section{
+background: linear-gradient(180deg, #e9bbbb 0%, rgb(255, 255, 255) 100%);
+display: flex; 
+align-items: center;
+text-align: center;
+justify-content: center;
+margin: 120px 140px;
+height: 300px;
+border-radius: 20px;
+
+}
+
+
+
+.party-date-data{
+font-weight: bold;
+
+}
+
+/* offer section */
+.new-best-offer{
+    max-width: 1320px;
+
+    display: flex;
+    
+    margin: 120px 140px;
+    gap: 20px;
+    align-items: center;
+
+}
+
+
+.circle-wrapper{
+    border: 15px solid red;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+
+.circle-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* holiday */
+.holiday{
+    margin: 140px 140px;
+    justify-content: center;
+    text-align: center;
+    
+    
+
+}
+
+
+
+/* offer section */
+
+.offer-image{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 140px 140px;
+    max-width: 1200px;
+    align-items: center;
+}
+
+.gift-box {
+    width: 48%;    
+    
+}
+.full-width{
+    width: 100%;
+}
+
+
+
+
+
+
+
+/* মেইন গ্যালারি সেকশন */
+.gallery-section {
+    display: grid;
+    /* জাদুটা এখানে: ১ লাইনে কোড, অটোমেটিক ৩ ভাগ হয়ে যাবে */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 10px 15px;
+    
+    max-width: 1320px;
+    margin: 120px 120px;   /* পেজের মাঝখানে আনার জন্য */
+}
+
+/* আপনার সব ইমেজ বক্সের স্টাইল */
+.img-gallery-one, .img-gallery-two {
+    /* আলাদা করে width দেওয়ার দরকার নেই, গ্রিড নিজেই সাইজ ঠিক করবে */
+    height: auto;
+}
+
+/* ইমেজের সাইজ ঠিক রাখার জন্য */
+.img-gallery-one img, .img-gallery-two img {
+    width: 100%;          /* পুরো বক্সে ফিট হবে */
+    height: 100%;         /* হাইট ঠিক থাকবে */
+    object-fit: cover;    /* ছবি চ্যাপ্টা হবে না */
+    border-radius: 16px;  /* গোল কোণা */
+    display: block;       /* ইমেজের নিচের এক্সট্রা সাদা দাগ দূর করতে */
+}
+
+
+/* subscribe-form */
+.newslatter{
+    display: flex;
+    margin: 120px 120px;
+    margin: 0px 120x;
+}
+
+.subscribe-form{
+    background-color: #ffffff;
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.05); 
+    max-width: 500px;
+    margin: 0 auto;
+    
+}
+
+.subscribe-form input {
+
+    /* flex: 1; */
+    padding: 18px 30px;
+    outline: none; 
+    font-size: 16px;
+    color: #333;
+    border: none;
+}
+
+
+
+
+.subscribe-form button {
+    background-color: #FF0000; /* লাল রং */
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+/* address-section */
+
+
+/* .footer-section{
+    background-color: #070211;
+    color: #FFFFFF;
+    margin: 0 auto;
+    padding: 50px 120px;
+}
+
+
+.footer-address{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+.social{
+    justify-content: center;
+    margin: 0 auto ;
+    text-align: center;
+}
+
+
+
+
+.last-part{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.social a{
+    font-size: 30px;
+} */
+
+
+
+
+
+/* ১. ফুটারের মেইন সেকশন */
+.footer-section {
+    background-color: #070211;
+    color: #FFFFFF;
+    padding: 60px 140px; /* ডানে-বামে ১৪০ পিক্সেল প্যাডিং দিলাম যাতে ওপরের সেকশনের সাথে মিলে */
+}
+
+/* ২. উপরের এবং নিচের অংশ (যেখানে দুই পাশে লেখা আছে) */
+.footer-address, .last-part {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ৩. সোশ্যাল আইকন (মাঝখানের অংশ) */
+.social {
+    display: flex;         /* এটা ছাড়া justify-content কাজ করবে না */
+    justify-content: center; /* আইকনগুলো মাঝখানে আনার জন্য */
+    gap: 30px;             /* আইকনগুলোর মাঝখানে ফাঁকা */
+    margin: 30px 0;        /* উপরে নিচে গ্যাপ */
+}
+
+/* ৪. আইকনের সাইজ ও কালার */
+.social a {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1); /* গোল ব্যাকগ্রাউন্ডের জন্য (অপশনাল) */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ৫. মাঝখানের দাগ (HR) */
+hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* হালকা কালার */
+    width: 100%; /* পুরো জায়গা নেবে, ফিক্সড ১০০০ পিক্সেল দেবেন না */
+    margin: 0;
+}
